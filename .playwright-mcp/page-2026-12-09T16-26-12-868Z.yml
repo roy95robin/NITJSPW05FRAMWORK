@@ -1,0 +1,102 @@
+- generic [active] [ref=e1]:
+  - generic [ref=e353]:
+    - navigation [ref=e355]:
+      - generic [ref=e357]:
+        - link "Automation Automation Practice":
+          - /url: ""
+          - generic [ref=e358] [cursor=pointer]:
+            - heading "Automation" [level=3] [ref=e359]
+            - paragraph [ref=e360]: Automation Practice
+      - text: 
+      - link "🎤 Meet Rahul Shetty in person — QA Career Event, Hyderabad, 30 Jan — Get your pass!" [ref=e361] [cursor=pointer]:
+        - /url: https://rahulshettyacademy.com/hyd-qa-summit
+      - list [ref=e362]:
+        - listitem [ref=e363] [cursor=pointer]:
+          - button " HOME" [ref=e364]:
+            - generic [ref=e365]: 
+            - text: HOME
+        - listitem
+        - listitem [ref=e366] [cursor=pointer]:
+          - button " ORDERS" [ref=e367]:
+            - generic [ref=e368]: 
+            - text: ORDERS
+        - listitem [ref=e369] [cursor=pointer]:
+          - button " Cart" [ref=e370]:
+            - generic [ref=e371]: 
+            - text: Cart
+        - listitem [ref=e372] [cursor=pointer]:
+          - button "Sign Out" [ref=e373]:
+            - generic [aria-hidden] [ref=e374]: 
+            - text: Sign Out
+    - table [ref=e376]:
+      - rowgroup [ref=e377]:
+        - row [ref=e378]:
+          - cell [ref=e379]:
+            - table [ref=e380]:
+              - rowgroup [ref=e381]:
+                - row [ref=e382]:
+                  - cell [ref=e383]
+                - row [ref=e384]:
+                  - cell [ref=e385]
+                - row [ref=e386]:
+                  - cell [ref=e387]
+                - row [ref=e388]:
+                  - cell [ref=e389]:
+                    - table [ref=e390]:
+                      - rowgroup [ref=e391]:
+                        - row [ref=e392]:
+                          - cell [ref=e393]:
+                            - table [ref=e394]:
+                              - rowgroup [ref=e395]:
+                                - row [ref=e396]:
+                                  - cell [ref=e397]:
+                                    - heading "Thankyou for the order." [level=1] [ref=e398]
+                                - row [ref=e399]:
+                                  - cell "You can see all the Orders in Orders History Page" [ref=e400]:
+                                    - text: You can see all the Orders in
+                                    - generic [ref=e401] [cursor=pointer]: Orders History Page
+                                - row [ref=e402]:
+                                  - cell "| 6b198123f1e24e33a3ef08e1 |" [ref=e403]
+                - row [ref=e405]:
+                  - cell [ref=e406]
+                - row [ref=e407]:
+                  - cell [ref=e408]:
+                    - table [ref=e409]:
+                      - rowgroup [ref=e410]:
+                        - row [ref=e411]:
+                          - cell [ref=e412]
+                        - row [ref=e414]:
+                          - cell [ref=e415]:
+                            - img "Queen" [ref=e416]
+                          - 'cell "ADIDAS ORIGINAL Qty: 1" [ref=e417]':
+                            - generic [ref=e418]: ADIDAS ORIGINAL
+                            - generic [ref=e419]: "Qty: 1"
+                          - cell "$ 11500 Ready to Ship" [ref=e420]:
+                            - generic [ref=e421]: $ 11500
+                            - strong [ref=e423]: Ready to Ship
+                        - row [ref=e424]:
+                          - cell "Items in your order may ship separately. View your order for shipping updates." [ref=e425]: Items in your order may ship separately.View your order for shipping updates.
+                        - row [ref=e426]:
+                          - button "Click To Download Order Details in CSV" [ref=e427] [cursor=pointer]
+                - row [ref=e428]:
+                  - cell [ref=e429]
+                - row [ref=e430]:
+                  - cell [ref=e431]:
+                    - table [ref=e432]:
+                      - rowgroup [ref=e433]:
+                        - row [ref=e434]:
+                          - cell [ref=e435]
+                        - row [ref=e436]:
+                          - cell "Questions? We're on call." [ref=e437]
+                        - row [ref=e438]:
+                          - cell "Monday to Friday 9am - 9pm" [ref=e439]
+                        - row [ref=e440]:
+                          - cell "Saturday to Sunday 10am - 6pm" [ref=e441]
+                        - row [ref=e442]:
+                          - cell "dummywebsite@rahulshettyacademy.com" [ref=e443]
+                        - row [ref=e444]:
+                          - cell [ref=e445]
+                - row [ref=e446]:
+                  - cell [ref=e447]
+                - row
+  - generic "Order Placed Successfully" [ref=e449]
